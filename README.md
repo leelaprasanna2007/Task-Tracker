@@ -17,4 +17,4 @@ This project helps users organize, track, and monitor tasks efficiently.
 ## Tools Used
 
 - Google Sheets
-- Microsoft Excel
+- Excel
